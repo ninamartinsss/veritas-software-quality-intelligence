@@ -1,0 +1,1 @@
+<testsuites><testsuite name="demo"><testcase classname="checkout" name="valid order" time="0.12"/><testcase classname="checkout" name="invalid order" time="0.05"/><testcase classname="checkout" name="refund" time="0.2"><failure/></testcase><testcase name="external service"><skipped/></testcase></testsuite></testsuites>
